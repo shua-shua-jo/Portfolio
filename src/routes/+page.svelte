@@ -80,7 +80,7 @@
 			</div>
 		</article>
 
-		<article class="card wide" data-reveal>
+		<article class="card" data-reveal>
 			<div class="card-top">
 				<span class="status op"><span class="dot"></span>Operational</span>
 			</div>
@@ -168,6 +168,7 @@
 			<div class="stack-list">
 				<span class="stack-item">Java</span><span class="stack-item">C#</span>
 				<span class="stack-item">Python</span><span class="stack-item">JavaScript</span>
+				<span class="stack-item">Rust</span>
 			</div>
 		</div>
 		<div class="stack-group" data-reveal style="--rd:.08s">
@@ -175,7 +176,7 @@
 			<div class="stack-list">
 				<span class="stack-item">ASP.NET</span><span class="stack-item">Angular</span>
 				<span class="stack-item">React</span><span class="stack-item">Svelte</span>
-				<span class="stack-item">Node.js</span>
+				<span class="stack-item">Node.js</span><span class="stack-item">egui</span>
 			</div>
 		</div>
 		<div class="stack-group" data-reveal style="--rd:.16s">
