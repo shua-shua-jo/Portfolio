@@ -721,6 +721,11 @@ section {
 	background: rgba(69, 224, 176, 0.08);
 	border: 1px solid rgba(69, 224, 176, 0.25);
 }
+.status.dev {
+	color: var(--amber);
+	background: rgba(245, 176, 76, 0.08);
+	border: 1px solid rgba(245, 176, 76, 0.3);
+}
 .status.archived {
 	color: var(--text-faint);
 	background: rgba(148, 163, 184, 0.06);

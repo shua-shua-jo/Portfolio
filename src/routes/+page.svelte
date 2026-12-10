@@ -61,6 +61,25 @@
 	</div>
 
 	<div class="projects-grid">
+		<article class="card" data-reveal>
+			<div class="card-top">
+				<span class="status dev"><span class="dot"></span>In Development</span>
+				<a class="card-link" href="https://github.com/shua-shua-jo/media-viewer"
+					>github <span>↗</span></a
+				>
+			</div>
+			<h3>Media Viewer</h3>
+			<p class="desc">
+				A fast, lightweight desktop app for browsing photos and videos, with favorites, zoom, and
+				preloaded navigation — built with Rust and egui.
+			</p>
+			<div class="tags">
+				<span class="tag">Rust</span><span class="tag">egui</span><span class="tag"
+					>Desktop App</span
+				>
+			</div>
+		</article>
+
 		<article class="card wide" data-reveal>
 			<div class="card-top">
 				<span class="status op"><span class="dot"></span>Operational</span>
